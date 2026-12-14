@@ -10,7 +10,7 @@
 
 ## 仿真文件说明
 
-- `multisim/` 目录包含综合实验Ⅰ的 5 个 Multisim 14 工程文件（`Design1.ms14` ~ `Design5.ms14`），供参考对照。
+- `multisim(25级 justice)/` 目录包含综合实验Ⅰ的 5 个 Multisim 14 工程文件（`Design1.ms14` ~ `Design5.ms14`），供参考对照。
 
 > 文 / [justice](https://github.com/just1cez)，2026-12
 
