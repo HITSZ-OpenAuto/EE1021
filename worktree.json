@@ -10,9 +10,9 @@
     "hash": "9f88325b0d1fba64f47535f64c3b2350546ce6db"
   },
   "README.md": {
-    "size": 1538,
-    "time": 1796966758,
-    "hash": "9f88325b0d1fba64f47535f64c3b2350546ce6db"
+    "size": 4707,
+    "time": 1797263490,
+    "hash": "0c75011f3b0fc027fbe6d8cd85ecb05a6533fc54"
   },
   "assignments/.gitkeep": {
     "size": 0,
@@ -24,10 +24,130 @@
     "time": 1796966758,
     "hash": "9f88325b0d1fba64f47535f64c3b2350546ce6db"
   },
-  "labs/.gitkeep": {
-    "size": 0,
-    "time": 1796966758,
-    "hash": "9f88325b0d1fba64f47535f64c3b2350546ce6db"
+  "labs/Exp01/Exp01-直流电路实验(25级 justice).pdf": {
+    "size": 1571502,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp01/README.md": {
+    "size": 377,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp02/Exp02-元器件参数测量和阻抗的串并联(25级 justice).pdf": {
+    "size": 576224,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp02/README.md": {
+    "size": 401,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp03/Exp03-互感电路实验(25级 justice).pdf": {
+    "size": 312794,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp03/README.md": {
+    "size": 377,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp04/Exp04-RLC元件的阻抗特性、谐振电路及RC选频网络特性(25级 justice).pdf": {
+    "size": 409294,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp04/README.md": {
+    "size": 421,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp05/Exp05-单管交流放大电路(25级 justice).pdf": {
+    "size": 314859,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp05/README.md": {
+    "size": 383,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp06/Exp06-集成运算放大器的应用实验(25级 justice).pdf": {
+    "size": 379855,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp06/README.md": {
+    "size": 395,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp07/Exp07-有源滤波电路研究(25级 justice).pdf": {
+    "size": 681481,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp07/README.md": {
+    "size": 383,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp08/Exp08-波形发生器实验(25级 justice).pdf": {
+    "size": 449073,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp08/README.md": {
+    "size": 380,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp09/Exp09-综合实验Ⅰ(25级 justice).pdf": {
+    "size": 538674,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
+  },
+  "labs/Exp09/README.md": {
+    "size": 741,
+    "time": 1797263757,
+    "hash": "57b53342f341d6266df81425abed3ef1ab1c9544"
+  },
+  "labs/Exp09/multisim(25级 justice)/Design1.ms14": {
+    "size": 70603,
+    "time": 1797263108,
+    "hash": "054ab7875d983c87e0893ae7d14bac291ca9fb18"
+  },
+  "labs/Exp09/multisim(25级 justice)/Design2.ms14": {
+    "size": 94857,
+    "time": 1797263108,
+    "hash": "054ab7875d983c87e0893ae7d14bac291ca9fb18"
+  },
+  "labs/Exp09/multisim(25级 justice)/Design3.ms14": {
+    "size": 146254,
+    "time": 1797263108,
+    "hash": "054ab7875d983c87e0893ae7d14bac291ca9fb18"
+  },
+  "labs/Exp09/multisim(25级 justice)/Design4.ms14": {
+    "size": 166358,
+    "time": 1797263108,
+    "hash": "054ab7875d983c87e0893ae7d14bac291ca9fb18"
+  },
+  "labs/Exp09/multisim(25级 justice)/Design5.ms14": {
+    "size": 164147,
+    "time": 1797263108,
+    "hash": "054ab7875d983c87e0893ae7d14bac291ca9fb18"
+  },
+  "labs/Exp10/Exp10-综合实验Ⅱ(25级 justice).pdf": {
+    "size": 967306,
+    "time": 1797265295,
+    "hash": "b6579556924cda9c01162ce3deb06aeb8608df88"
+  },
+  "labs/Exp10/README.md": {
+    "size": 374,
+    "time": 1797262795,
+    "hash": "f4f668957135e4db16eccd74831c118a9de36a55"
   },
   "notes/.gitkeep": {
     "size": 0,
@@ -35,9 +155,9 @@
     "hash": "9f88325b0d1fba64f47535f64c3b2350546ce6db"
   },
   "readme.toml": {
-    "size": 1996,
-    "time": 1796966758,
-    "hash": "9f88325b0d1fba64f47535f64c3b2350546ce6db"
+    "size": 4772,
+    "time": 1797263851,
+    "hash": "f4315161092693adf5687b0cf4a56c8b56168384"
   },
   "slides/.gitkeep": {
     "size": 0,
